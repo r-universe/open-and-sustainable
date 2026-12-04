@@ -5,7 +5,7 @@
 [submodule "jacquard"]
 	path = jacquard
 	url = https://github.com/open-and-sustainable/jacquard
-	branch = *release
+	branch = v0.1.0
 	subdir = r-package
 [submodule "prismaid"]
 	path = prismaid
