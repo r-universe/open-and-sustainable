@@ -2,6 +2,11 @@
 	path = .registry
 	url = https://github.com/open-and-sustainable/open-and-sustainable.r-universe.dev
 	branch = HEAD
+[submodule "jacquard"]
+	path = jacquard
+	url = https://github.com/open-and-sustainable/jacquard
+	branch = *release
+	subdir = r-package
 [submodule "prismaid"]
 	path = prismaid
 	url = https://github.com/open-and-sustainable/prismaid
